@@ -1,0 +1,27 @@
+[project]
+name = "solardata"
+version = "0.1.0"
+description = "Curated PVDAQ solar plant data (irradiance, module/inverter temperature, power, tracker angles) with a local query and visualization app."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pvlib>=0.16.1",
+    "pyarrow>=26.0.1",
+    "sqlmodel>=0.0.50",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+pvdaq-download = "pvdaq_elt.pvdaq_download:main"
+build-extract = "pvdaq_elt.build_extract:main"
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "pvdaq_elt"
+module-root = ""

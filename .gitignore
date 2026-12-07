@@ -1,0 +1,21 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Local data (re-creatable with `uv run pvdaq-download`)
+pvdaq_elt/raw/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.duckdb
+*.part
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
