@@ -3,6 +3,8 @@ name = "solardata"
 version = "0.1.0"
 description = "Curated PVDAQ solar plant data (irradiance, module/inverter temperature, power, tracker angles) with a local query and visualization app."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.13"
 dependencies = [
     "duckdb>=2.0.1",
